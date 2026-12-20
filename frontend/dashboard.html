@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7fb">
+    <title>Your dashboard | Northstar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+    <script src="/script.js" defer></script>
+</head>
+<body class="dashboard-body" data-page="dashboard">
+    <header class="dashboard-header">
+        <a class="brand" href="/dashboard.html" aria-label="Northstar dashboard"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>northstar</span></a>
+        <button class="signout-button" type="button" data-logout><span aria-hidden="true">↗</span> Sign out</button>
+    </header>
+    <main class="dashboard-main">
+        <div class="dashboard-heading">
+            <p class="eyebrow">YOUR NORTHSTAR</p>
+            <h1>Welcome in, <span data-username>friend</span>.</h1>
+            <p class="intro">Your space is ready whenever you are.</p>
+        </div>
+        <div class="notice dashboard-notice" data-message role="status" aria-live="polite" hidden></div>
+        <section class="dashboard-grid" aria-label="Your account">
+            <article class="welcome-card">
+                <div class="welcome-card-decoration" aria-hidden="true">✦</div>
+                <span class="card-tag">A MOMENT FOR YOU</span>
+                <h2>You're right<br>where you need to be.</h2>
+                <p>Take a breath, make a plan, or simply enjoy the feeling of being all set up.</p>
+                <span class="welcome-signature">Here's to what comes next.</span>
+            </article>
+            <article class="profile-card">
+                <div class="profile-card-heading"><div><p class="eyebrow">ACCOUNT DETAILS</p><h2>Your profile</h2></div><span class="profile-status"><i></i> Active</span></div>
+                <div class="profile-avatar" data-avatar aria-hidden="true">N</div>
+                <div class="profile-details">
+                    <div><span class="detail-label">Name</span><strong data-profile-name>Loading…</strong></div>
+                    <div><span class="detail-label">Email address</span><strong data-profile-email>Loading…</strong></div>
+                    <div><span class="detail-label">Member since</span><strong data-profile-created>Loading…</strong></div>
+                </div>
+                <div class="profile-card-foot"><span class="lock-icon" aria-hidden="true">◈</span><span>Your account is secured by Supabase Auth.</span></div>
+            </article>
+        </section>
+        <div class="dashboard-bottom"><span>One thing at a time.</span><span>Made for a little more clarity <b>✦</b></span></div>
+    </main>
+    <footer class="dashboard-footer">© 2026 Northstar <span>·</span> A calmer way to work.</footer>
+</body>
+</html>

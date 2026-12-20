@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7fb">
+    <title>Create account | Northstar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+    <script src="/script.js" defer></script>
+</head>
+<body data-page="signup">
+    <main class="auth-layout">
+        <section class="auth-panel">
+            <a class="brand" href="/" aria-label="Northstar home"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>northstar</span></a>
+            <div class="auth-content">
+                <p class="eyebrow">YOUR SPACE STARTS HERE</p>
+                <h1>A fresh start<br>looks good on you.</h1>
+                <p class="intro">Create an account and bring your best work into focus.</p>
+                <div class="notice" data-message role="status" aria-live="polite" hidden></div>
+                <form data-form="signup" novalidate>
+                    <label class="field-label" for="signup-name">Your name</label>
+                    <input class="text-input" id="signup-name" name="username" type="text" autocomplete="name" placeholder="Alex Morgan" minlength="2" maxlength="40" required>
+                    <label class="field-label" for="signup-email">Email address</label>
+                    <input class="text-input" id="signup-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                    <label class="field-label" for="signup-password">Create a password</label>
+                    <div class="password-wrap">
+                        <input class="text-input" id="signup-password" name="password" type="password" autocomplete="new-password" placeholder="At least 8 characters" minlength="8" maxlength="72" required>
+                        <button class="password-toggle" type="button" data-toggle-password aria-label="Show password">Show</button>
+                    </div>
+                    <p class="field-hint">Use at least 8 characters to keep your account secure.</p>
+                    <button class="primary-button" type="submit"><span class="button-label">Create account</span><span class="spinner" aria-hidden="true"></span></button>
+                </form>
+                <p class="switch-copy">Already have an account? <a class="text-link" href="/">Sign in</a></p>
+            </div>
+            <footer class="auth-footer"><span>© 2026 Northstar</span><span>Your next chapter starts here.</span></footer>
+        </section>
+        <aside class="visual-panel signup-visual">
+            <div class="visual-orb orb-one"></div><div class="visual-orb orb-two"></div>
+            <div class="visual-copy">
+                <span class="visual-kicker"><span class="status-dot"></span> A little more in sync</span>
+                <h2>Bring your<br>best self along.</h2>
+                <p>Small steps add up. Make a space for the work and moments you care about.</p>
+            </div>
+            <div class="quote-card"><span class="quote-mark">“</span><p>Clarity comes from making space for the things that matter.</p><span class="quote-author">A GOOD PLACE TO BEGIN</span></div>
+            <div class="visual-footer"><span>Thoughtfully designed for your day.</span><span>02 — 04</span></div>
+        </aside>
+    </main>
+</body>
+</html>
